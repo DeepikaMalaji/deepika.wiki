@@ -22,9 +22,9 @@
 # This is my email id
 [deepikamalaji@gmail.com](mailto:deepikamalaji@gmail.com)
 # youtube channel
-<dev align="left">
-   <a href="https://www.youtube.com/watch?9SB4tfD0hxM">
-      <img src ="https://img.youtube.com/vi/o.jpg9SB4tfD0hxMjpg"style="width:100%;">
+<div align="left">
+   <a href="https://www.youtube.com/watch?v=9SB4tfD0hxM">
+      <img src ="https://img.youtube.com/vi/9SB4tfD0hxM/o.jpg"style="width:100%;">
    </a>
 </div>
 
